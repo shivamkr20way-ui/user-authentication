@@ -4,7 +4,7 @@ import dotenv from 'dotenv';
 dotenv.config();
 
 const serverApi =
-  process.env.server_api || process.env.VITE_API_URL || 'http://localhost:5000';
+  process.env.VITE_API_URL || process.env.server_api || 'http://localhost:5000';
 
 // https://vite.dev/config/
 export default defineConfig({
